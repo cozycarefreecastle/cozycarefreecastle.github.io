@@ -1,0 +1,5 @@
+# Anchor local state (worktrees, caches) — never commit
+var/
+
+__pycache__/
+*.pyc
