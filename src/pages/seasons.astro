@@ -1,0 +1,18 @@
+---
+import { getCollection, render } from "astro:content";
+import { BOOK_URL } from "../lib/site";
+import Base from "../layouts/Base.astro";
+const seasons = (await getCollection("seasons")).sort((a, b) => a.data.weight - b.data.weight || a.data.title.localeCompare(b.data.title));
+const rendered = await Promise.all(seasons.map(async (season) => ({ season, Content: (await render(season)).Content })));
+---
+<Base title="Seasons" description="Seasonal stays at Cozy Carefree Castle, from a month through one defined season.">
+  <h1>Seasons</h1>
+  <p class="lede">Stays run with the season. A term is at least 30 days and no longer than one defined season.</p>
+  <p><a class="book" href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a></p>
+  {rendered.map(({ season, Content }) => (
+    <article class="section">
+      <h2>{season.data.title}</h2>
+      <div class="prose"><Content /></div>
+    </article>
+  ))}
+</Base>

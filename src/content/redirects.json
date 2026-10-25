@@ -1,0 +1,886 @@
+[
+  {
+    "from": "/activity/big-game-hunting",
+    "to": "/seasons"
+  },
+  {
+    "from": "/activity/disc-golf",
+    "to": "/seasons"
+  },
+  {
+    "from": "/activity/kayaking",
+    "to": "/seasons"
+  },
+  {
+    "from": "/activity/mountain-lion-hunting",
+    "to": "/seasons"
+  },
+  {
+    "from": "/activity/sheep-hunting",
+    "to": "/seasons"
+  },
+  {
+    "from": "/activity/skiing",
+    "to": "/seasons"
+  },
+  {
+    "from": "/activity/small-game-hunting",
+    "to": "/seasons"
+  },
+  {
+    "from": "/activity/snowboarding",
+    "to": "/seasons"
+  },
+  {
+    "from": "/amenities",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/automated-rooftop-snow-melting",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/furnace/1",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/furnace/2",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/great-hall-lights",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/keypad",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/seasonal-automatic-irrigation",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/smart-thermostat",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/water-heater",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/weekly-trash-service",
+    "to": "/house"
+  },
+  {
+    "from": "/amenity/wifi",
+    "to": "/house"
+  },
+  {
+    "from": "/book",
+    "to": "/stay"
+  },
+  {
+    "from": "/frequently-asked-questions",
+    "to": "/faq"
+  },
+  {
+    "from": "/location/back-yard",
+    "to": "/house"
+  },
+  {
+    "from": "/location/balcony",
+    "to": "/house"
+  },
+  {
+    "from": "/location/front-yard",
+    "to": "/house"
+  },
+  {
+    "from": "/location/indside/floor/1/great-hall",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/1/bath",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/1/dining-room",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/1/kitchen",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/1/laundry",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/1/stairway",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/2/bath",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/2/mini",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/2/retreat",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/2/solarium",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/2/suite",
+    "to": "/house"
+  },
+  {
+    "from": "/location/inside/floor/3/loft",
+    "to": "/house"
+  },
+  {
+    "from": "/location/north-yard",
+    "to": "/house"
+  },
+  {
+    "from": "/location/south-yard",
+    "to": "/house"
+  },
+  {
+    "from": "/locations",
+    "to": "/house"
+  },
+  {
+    "from": "/node/1",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/10",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/100",
+    "to": "/"
+  },
+  {
+    "from": "/node/101",
+    "to": "/"
+  },
+  {
+    "from": "/node/102",
+    "to": "/"
+  },
+  {
+    "from": "/node/103",
+    "to": "/"
+  },
+  {
+    "from": "/node/104",
+    "to": "/"
+  },
+  {
+    "from": "/node/105",
+    "to": "/house"
+  },
+  {
+    "from": "/node/106",
+    "to": "/house"
+  },
+  {
+    "from": "/node/107",
+    "to": "/"
+  },
+  {
+    "from": "/node/108",
+    "to": "/house"
+  },
+  {
+    "from": "/node/109",
+    "to": "/house"
+  },
+  {
+    "from": "/node/11",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/110",
+    "to": "/house"
+  },
+  {
+    "from": "/node/111",
+    "to": "/house"
+  },
+  {
+    "from": "/node/112",
+    "to": "/"
+  },
+  {
+    "from": "/node/113",
+    "to": "/house"
+  },
+  {
+    "from": "/node/114",
+    "to": "/house"
+  },
+  {
+    "from": "/node/115",
+    "to": "/house"
+  },
+  {
+    "from": "/node/116",
+    "to": "/house"
+  },
+  {
+    "from": "/node/117",
+    "to": "/house"
+  },
+  {
+    "from": "/node/118",
+    "to": "/"
+  },
+  {
+    "from": "/node/119",
+    "to": "/"
+  },
+  {
+    "from": "/node/120",
+    "to": "/"
+  },
+  {
+    "from": "/node/121",
+    "to": "/"
+  },
+  {
+    "from": "/node/122",
+    "to": "/"
+  },
+  {
+    "from": "/node/123",
+    "to": "/"
+  },
+  {
+    "from": "/node/124",
+    "to": "/"
+  },
+  {
+    "from": "/node/125",
+    "to": "/"
+  },
+  {
+    "from": "/node/127",
+    "to": "/"
+  },
+  {
+    "from": "/node/13",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/130",
+    "to": "/house"
+  },
+  {
+    "from": "/node/132",
+    "to": "/house"
+  },
+  {
+    "from": "/node/133",
+    "to": "/house"
+  },
+  {
+    "from": "/node/134",
+    "to": "/house"
+  },
+  {
+    "from": "/node/135",
+    "to": "/house"
+  },
+  {
+    "from": "/node/136",
+    "to": "/house"
+  },
+  {
+    "from": "/node/14",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/15",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/16",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/17",
+    "to": "/area"
+  },
+  {
+    "from": "/node/19",
+    "to": "/area"
+  },
+  {
+    "from": "/node/2",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/21",
+    "to": "/area"
+  },
+  {
+    "from": "/node/3",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/36",
+    "to": "/area"
+  },
+  {
+    "from": "/node/38",
+    "to": "/area"
+  },
+  {
+    "from": "/node/39",
+    "to": "/area"
+  },
+  {
+    "from": "/node/4",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/40",
+    "to": "/area"
+  },
+  {
+    "from": "/node/41",
+    "to": "/area"
+  },
+  {
+    "from": "/node/42",
+    "to": "/area"
+  },
+  {
+    "from": "/node/43",
+    "to": "/area"
+  },
+  {
+    "from": "/node/44",
+    "to": "/area"
+  },
+  {
+    "from": "/node/45",
+    "to": "/area"
+  },
+  {
+    "from": "/node/46",
+    "to": "/area"
+  },
+  {
+    "from": "/node/47",
+    "to": "/area"
+  },
+  {
+    "from": "/node/48",
+    "to": "/area"
+  },
+  {
+    "from": "/node/49",
+    "to": "/area"
+  },
+  {
+    "from": "/node/5",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/50",
+    "to": "/area"
+  },
+  {
+    "from": "/node/51",
+    "to": "/area"
+  },
+  {
+    "from": "/node/52",
+    "to": "/area"
+  },
+  {
+    "from": "/node/525",
+    "to": "/stay"
+  },
+  {
+    "from": "/node/526",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/527",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/528",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/529",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/53",
+    "to": "/area"
+  },
+  {
+    "from": "/node/531",
+    "to": "/"
+  },
+  {
+    "from": "/node/532",
+    "to": "/"
+  },
+  {
+    "from": "/node/533",
+    "to": "/"
+  },
+  {
+    "from": "/node/534",
+    "to": "/area"
+  },
+  {
+    "from": "/node/535",
+    "to": "/area"
+  },
+  {
+    "from": "/node/536",
+    "to": "/area"
+  },
+  {
+    "from": "/node/538",
+    "to": "/area"
+  },
+  {
+    "from": "/node/54",
+    "to": "/"
+  },
+  {
+    "from": "/node/540",
+    "to": "/area"
+  },
+  {
+    "from": "/node/544",
+    "to": "/area"
+  },
+  {
+    "from": "/node/545",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/546",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/549",
+    "to": "/house"
+  },
+  {
+    "from": "/node/55",
+    "to": "/area"
+  },
+  {
+    "from": "/node/553",
+    "to": "/"
+  },
+  {
+    "from": "/node/56",
+    "to": "/area"
+  },
+  {
+    "from": "/node/565",
+    "to": "/house"
+  },
+  {
+    "from": "/node/566",
+    "to": "/house"
+  },
+  {
+    "from": "/node/570",
+    "to": "/"
+  },
+  {
+    "from": "/node/572",
+    "to": "/"
+  },
+  {
+    "from": "/node/58",
+    "to": "/area"
+  },
+  {
+    "from": "/node/59",
+    "to": "/"
+  },
+  {
+    "from": "/node/6",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/60",
+    "to": "/"
+  },
+  {
+    "from": "/node/62",
+    "to": "/area"
+  },
+  {
+    "from": "/node/63",
+    "to": "/"
+  },
+  {
+    "from": "/node/64",
+    "to": "/area"
+  },
+  {
+    "from": "/node/65",
+    "to": "/area"
+  },
+  {
+    "from": "/node/66",
+    "to": "/"
+  },
+  {
+    "from": "/node/67",
+    "to": "/"
+  },
+  {
+    "from": "/node/68",
+    "to": "/"
+  },
+  {
+    "from": "/node/69",
+    "to": "/"
+  },
+  {
+    "from": "/node/7",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/70",
+    "to": "/"
+  },
+  {
+    "from": "/node/71",
+    "to": "/"
+  },
+  {
+    "from": "/node/72",
+    "to": "/"
+  },
+  {
+    "from": "/node/73",
+    "to": "/"
+  },
+  {
+    "from": "/node/74",
+    "to": "/"
+  },
+  {
+    "from": "/node/75",
+    "to": "/"
+  },
+  {
+    "from": "/node/77",
+    "to": "/"
+  },
+  {
+    "from": "/node/78",
+    "to": "/"
+  },
+  {
+    "from": "/node/79",
+    "to": "/"
+  },
+  {
+    "from": "/node/8",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/82",
+    "to": "/"
+  },
+  {
+    "from": "/node/83",
+    "to": "/"
+  },
+  {
+    "from": "/node/85",
+    "to": "/"
+  },
+  {
+    "from": "/node/86",
+    "to": "/"
+  },
+  {
+    "from": "/node/87",
+    "to": "/"
+  },
+  {
+    "from": "/node/88",
+    "to": "/"
+  },
+  {
+    "from": "/node/89",
+    "to": "/"
+  },
+  {
+    "from": "/node/9",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/90",
+    "to": "/"
+  },
+  {
+    "from": "/node/91",
+    "to": "/"
+  },
+  {
+    "from": "/node/92",
+    "to": "/"
+  },
+  {
+    "from": "/node/93",
+    "to": "/"
+  },
+  {
+    "from": "/node/94",
+    "to": "/"
+  },
+  {
+    "from": "/node/95",
+    "to": "/"
+  },
+  {
+    "from": "/node/96",
+    "to": "/"
+  },
+  {
+    "from": "/node/97",
+    "to": "/"
+  },
+  {
+    "from": "/node/98",
+    "to": "/"
+  },
+  {
+    "from": "/node/99",
+    "to": "/"
+  },
+  {
+    "from": "/season/early-fall",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/early-spring",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/early-summer",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/early-winter",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/fall",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/late-fall",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/late-spring",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/late-summer",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/late-winter",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/mid-spring",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/mid-summer",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/mid-winter",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/spring",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/spring-and-summer",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/spring-summer-and-fall",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/summer",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/winter",
+    "to": "/seasons"
+  },
+  {
+    "from": "/season/winter-and-spring",
+    "to": "/seasons"
+  },
+  {
+    "from": "/seasons/fall-and-winter",
+    "to": "/seasons"
+  },
+  {
+    "from": "/venue/chimney-rock",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/city-market",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/cloman-park",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/coyote-hill",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/cumbres-toltec-steam-train-chama",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/durango-airport",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/echo-canyon-reservoir",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/great-sand-dunes",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/hatcher-lake",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/higher-grounds-coffee",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/mesa-verde",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/navajo-lake-marina",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/navajo-state-park",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/overlook-hot-springs",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/pagosa-hot-springs-resort",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/pagosa-lake",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/pagosa-lakes-rec-center",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/pagosa-springs-center-for-the-arts",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/pagosa-springs-golf-club",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/parelli-ranch",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/piedra-falls",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/piedra-river-valley",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/reservoir-hill",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/river-center-park",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/san-juan-river",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/stephens-pagosa-springs-airport",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/town-park",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/walmart",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/williams-creek-reservoir",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/wolf-creek",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/wolf-creek-ski-area",
+    "to": "/area"
+  },
+  {
+    "from": "/venue/yamaguchi-park",
+    "to": "/area"
+  },
+  {
+    "from": "/venues",
+    "to": "/area"
+  }
+]

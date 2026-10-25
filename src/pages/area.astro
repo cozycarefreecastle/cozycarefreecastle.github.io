@@ -1,0 +1,21 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+const places = (await getCollection("places")).sort((a, b) => {
+  const am = a.data.minutes ?? 9999;
+  const bm = b.data.minutes ?? 9999;
+  return am - bm || a.data.title.localeCompare(b.data.title);
+});
+---
+<Base title="Around Pagosa Springs" description="Places near Cozy Carefree Castle, listed by approximate drive time.">
+  <h1>Around Pagosa Springs</h1>
+  <p class="lede">Nearby places, sorted by approximate driving time from the castle.</p>
+  <ul class="place-list">
+    {places.map((place) => (
+      <li>
+        <span>{place.data.url ? <a href={place.data.url}>{place.data.title}</a> : place.data.title}</span>
+        {place.data.minutes !== undefined && <span>{place.data.minutes} min</span>}
+      </li>
+    ))}
+  </ul>
+</Base>

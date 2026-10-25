@@ -1,6 +1,8 @@
 # Anchor conventions for this project
 
-Detected/declared language or framework: **node**
+Detected/declared language or framework: **astro** (TypeScript, static output)
+
+- Composition is Astro components plus narrow TypeScript modules. Content types are collections, not subclasses.
 
 - Follow SOLID principles by default (see `.anchor/ANCHOR.md`, "Code quality defaults").
 - Prefer node's idiomatic composition mechanism over deep inheritance: interfaces (TypeScript) or small duck-typed composable objects (JS) — avoid deep class hierarchies.

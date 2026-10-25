@@ -1,0 +1,15 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+const items = (await getCollection("faq")).sort((a, b) => a.data.weight - b.data.weight);
+const rendered = await Promise.all(items.map(async (item) => ({ item, Content: (await render(item)).Content })));
+---
+<Base title="FAQ" description="Frequently asked questions about staying at Cozy Carefree Castle.">
+  <h1>Frequently asked questions</h1>
+  {rendered.map(({ item, Content }) => (
+    <article class="section">
+      <h2>{item.data.title}</h2>
+      <div class="prose"><Content /></div>
+    </article>
+  ))}
+</Base>

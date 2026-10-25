@@ -1,0 +1,33 @@
+---
+import { BOOK_URL } from "../lib/site";
+import Base from "../layouts/Base.astro";
+import frontYard from "../assets/migrated/00a1145-hdr-copy-66184b80.jpg";
+import greatHall from "../assets/migrated/the-great-hall-entry-2c8d161b.jpg";
+import dining from "../assets/migrated/the-great-hall-dining-room-b79d7884.jpg";
+import northYard from "../assets/migrated/20210427-084600-09239f3a.jpg";
+
+const wanted = [
+  { src: frontYard, alt: "Front Yard" },
+  { src: greatHall, alt: "The Great Hall Entry" },
+  { src: dining, alt: "The Great Hall Dining Room" },
+  { src: northYard, alt: "Cozy Carefree Castle north yard with light snow falling." },
+];
+---
+<Base title="Cozy Carefree Castle" description="A rustic Tudor-inspired seasonal rental in Pagosa Springs, Colorado.">
+  <h1>Cozy Carefree Castle</h1>
+  <p class="lede">
+    Cozy Carefree Castle™ is a rustic Tudor-inspired four-bedroom, two-bath house in Pagosa Springs, built around two Colorado stone fireplaces. A renovation blended modern comfort with the original rooms, including a large third-floor loft.
+  </p>
+  <p>
+    Come for Pagosa Springs, Wolf Creek Ski Area, and the San Juan Mountains. The driveway fits cars and an RV up to 32 feet.
+    <a href="/house">See the house</a>
+  </p>
+  <p><a class="book" href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a></p>
+  <div class="hero-grid">
+    {wanted.map((photo) => (
+      <figure>
+        <img src={photo.src.src} width={photo.src.width} height={photo.src.height} alt={photo.alt} />
+      </figure>
+    ))}
+  </div>
+</Base>

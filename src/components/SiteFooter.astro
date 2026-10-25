@@ -1,0 +1,18 @@
+---
+import NewsletterForm from "./NewsletterForm.astro";
+import { BOOK_URL, NAV } from "../lib/site";
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <nav aria-label="Footer">
+        {NAV.map((item) => <a href={item.href}>{item.label}</a>)}
+        <a href="/stay">Stay</a>
+        <a href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a>
+      </nav>
+      <p>Cozy Carefree Castle™ · © {year} Cozy Carefree Castle, LLC</p>
+    </div>
+    <NewsletterForm />
+  </div>
+</footer>
