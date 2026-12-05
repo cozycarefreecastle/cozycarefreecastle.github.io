@@ -66,6 +66,9 @@ The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.c
 | FAQ | `src/content/faq/` |
 | Home and Stay text | `src/pages/index.astro`, `src/pages/stay.astro` |
 | Booking link and nav | `src/lib/site.ts` (the link is also in `public/404.html` and `scripts/check-public-routes.mjs`) |
+| Home side column (About Pagosa Springs) | `src/components/AboutPagosa.astro` |
+| Colors and fonts | `src/styles/global.css` and the font link in `src/layouts/Base.astro` (`public/404.html` repeats them) |
+| Logo and icons | `src/assets/brand/logo.png`, `public/favicon.png`, `public/apple-touch-icon.png` |
 | Old-URL redirects | `src/content/redirects.json` |
 
 ## Deploy to GitHub Pages

@@ -17,10 +17,10 @@ const rendered = await Promise.all(
   <ul class="place-list">
     {rendered.map(({ place, Content }) => (
       <li>
-        {place.data.image && <Image class="thumb" src={place.data.image} alt={place.data.imageAlt} width={320} />}
-        <span>{place.data.url ? <a href={place.data.url}>{place.data.title}</a> : place.data.title}</span>
-        {place.data.minutes !== undefined && <span>{place.data.minutes} min</span>}
-        {Content && <div class="place-note prose"><Content /></div>}
+        {place.data.image && <Image class="photo" src={place.data.image} alt={place.data.imageAlt} width={1320} />}
+        <div>{place.data.url ? <a href={place.data.url}>{place.data.title}</a> : place.data.title}</div>
+        {place.data.minutes !== undefined && <div>{place.data.minutes} minutes from Cozy Carefree Castle</div>}
+        {Content && <div class="prose"><Content /></div>}
       </li>
     ))}
   </ul>

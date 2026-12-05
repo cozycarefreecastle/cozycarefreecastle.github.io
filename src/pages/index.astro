@@ -1,42 +1,30 @@
 ---
+import { Image } from "astro:assets";
 import { BOOK_URL } from "../lib/site";
 import Base from "../layouts/Base.astro";
+import AboutPagosa from "../components/AboutPagosa.astro";
 import frontYard from "../assets/migrated/00a1145-hdr-copy-c315c3b5.jpg";
 import greatHall from "../assets/migrated/the-great-hall-entry-5200ad7a.jpg";
 import dining from "../assets/migrated/the-great-hall-dining-room-1505e9cf.jpg";
 import northYard from "../assets/migrated/20210427-084600-ce494f8a.jpg";
-
-const wanted = [
-  { src: frontYard, alt: "Front Yard" },
-  { src: greatHall, alt: "The Great Hall Entry" },
-  { src: dining, alt: "The Great Hall Dining Room" },
-  { src: northYard, alt: "Cozy Carefree Castle north yard with light snow falling." },
-];
 ---
 <Base title="Cozy Carefree Castle" description="A rustic Tudor-inspired seasonal rental in Pagosa Springs, Colorado.">
-  <h1>Cozy Carefree Castle</h1>
-  <p class="lede">
-    Cozy Carefree Castle™ is a rustic Tudor-inspired four-bedroom, two-bath house in Pagosa Springs, built around two Colorado stone fireplaces. A renovation blended modern comfort with the original rooms, including a large third-floor loft.
-  </p>
-  <p>
-    Come for Pagosa Springs, Wolf Creek Ski Area, and the San Juan Mountains. The driveway fits cars and an RV up to 32 feet.
-    See the house <a href="/interior">inside</a> and <a href="/exterior">outside</a>.
-  </p>
-  <p><a class="book" href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a></p>
-  <h2>About Pagosa Springs</h2>
-  <ul>
-    <li><a href="https://visitpagosasprings.com/index.php?section=things-to-do-activities&subcategory_id=25">Pagosa backcountry</a></li>
-    <li><a href="https://www.pagosahotsprings.com/hot-springs">Pagosa Hot Springs, along the San Juan River</a></li>
-    <li><a href="https://wolfcreekski.com">Wolf Creek Ski Resort</a></li>
-    <li><a href="https://plpoalifestyle.com/pagosa-lakes-gallery">Pagosa Lakes gallery</a></li>
-    <li><a href="https://visitpagosasprings.com/index.php?section=things-to-do-activities&subcategory_id=27&season=">Public lake activities</a></li>
-    <li><a href="https://www.plpoa.com/page/22408~365061/Lakes-and-Fishing">Private lake activities</a></li>
-  </ul>
-  <div class="hero-grid">
-    {wanted.map((photo) => (
-      <figure>
-        <img src={photo.src.src} width={photo.src.width} height={photo.src.height} alt={photo.alt} />
-      </figure>
-    ))}
-  </div>
+  <h1>Introducing the Castle</h1>
+  <figure>
+    <Image src={frontYard} alt="Front Yard" width={1320} loading="eager" />
+    <figcaption>Cozy Carefree Castle™ is a rustic Tudor-inspired four-bedroom, two-bath house in Pagosa Springs, built around two Colorado stone fireplaces.</figcaption>
+  </figure>
+  <figure>
+    <Image src={greatHall} alt="The Great Hall Entry" width={1320} />
+    <figcaption>A renovation blended modern comfort with the original rooms, including a large third-floor loft. See the house <a href="/interior">inside</a> and <a href="/exterior">outside</a>.</figcaption>
+  </figure>
+  <figure>
+    <Image src={dining} alt="The Great Hall Dining Room" width={1320} />
+  </figure>
+  <figure>
+    <Image src={northYard} alt="Cozy Carefree Castle north yard with light snow falling." width={1320} />
+    <figcaption>Come for Pagosa Springs, Wolf Creek Ski Area, and the San Juan Mountains. The driveway fits cars and an RV up to 32 feet.</figcaption>
+  </figure>
+  <p><a class="button" href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a></p>
+  <AboutPagosa slot="sidebar" />
 </Base>

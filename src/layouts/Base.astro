@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
+import NewsletterForm from "../components/NewsletterForm.astro";
 interface Props {
   title: string;
   description: string;
@@ -17,15 +18,23 @@ const full = title.includes("Cozy Carefree Castle") ? title : `${title} | Cozy C
     <title>{full}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Source+Sans+3:wght@400;650&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Roboto+Condensed:wght@300;400&display=swap" rel="stylesheet" />
   </head>
   <body>
     <SiteHeader />
-    <main id="main" class="wrap">
-      <slot />
-    </main>
+    <div class="wrap page">
+      <main id="main" class="content">
+        <slot />
+      </main>
+      <aside class="sidebar" aria-label="More">
+        <NewsletterForm />
+        <slot name="sidebar" />
+      </aside>
+    </div>
     <SiteFooter />
   </body>
 </html>

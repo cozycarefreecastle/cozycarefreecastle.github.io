@@ -28,8 +28,22 @@
       const hit = rules.find(([prefix]) => path === prefix || path.startsWith(prefix + "/"));
       if (hit) location.replace(hit[1]);
     </script>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@300;400&display=swap" rel="stylesheet" />
+    <style>
+      body { margin: 0; font: 15px/1.6 "Open Sans", "Helvetica Neue", Arial, sans-serif; color: #2d2d2d; background: #ffffff; }
+      header { background: #f1f1f1; padding: 1.25rem 1rem; text-align: center; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08); }
+      header a { display: inline-flex; flex-direction: column; align-items: center; color: #505050; text-decoration: none; font: 400 25px/1.5 "Roboto Condensed", "Arial Narrow", Arial, sans-serif; }
+      header img { border-radius: 50%; }
+      main { max-width: 40rem; margin: 0 auto; padding: 3rem 1rem; }
+      h1 { font: 300 clamp(1.75rem, 6vw, 2.5rem)/1.2 "Roboto Condensed", "Arial Narrow", Arial, sans-serif; letter-spacing: 0.2em; text-transform: uppercase; }
+      a { color: #505050; }
+    </style>
   </head>
   <body>
+    <header>
+      <a href="/"><img src="/apple-touch-icon.png" alt="" width="60" height="60" />Cozy Carefree Castle</a>
+    </header>
     <main>
       <h1>Page not found</h1>
       <p>That address is not on this site.</p>

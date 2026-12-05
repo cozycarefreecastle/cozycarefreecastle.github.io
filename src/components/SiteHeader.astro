@@ -1,16 +1,21 @@
 ---
+import { Image } from "astro:assets";
+import logo from "../assets/brand/logo.png";
 import { BOOK_URL, NAV, SITE_NAME } from "../lib/site";
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 ---
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="wordmark" href="/">{SITE_NAME}</a>
+    <a class="brand" href="/">
+      <Image class="logo" src={logo} alt={SITE_NAME} width={60} height={60} densities={[1, 2]} loading="eager" />
+      <span class="site-name" aria-hidden="true">{SITE_NAME}</span>
+    </a>
     <nav class="nav" aria-label="Main">
       {NAV.map((item) => (
         <a href={item.href} aria-current={path === item.href ? "page" : undefined}>{item.label}</a>
       ))}
-      <a class="book" href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a>
+      <a class="button" href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a>
     </nav>
   </div>
 </header>

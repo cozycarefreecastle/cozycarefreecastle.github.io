@@ -1,0 +1,45 @@
+---
+import { Image } from "astro:assets";
+import backcountry from "../assets/migrated/piedra-valley-495-6c0a7dbf.jpg";
+import town from "../assets/migrated/pagosa-springs-co-2-06113447.jpg";
+import wolfCreek from "../assets/migrated/wolf-creek-ski-area-1350x900-85-9ed65b8c.jpg";
+import lake from "../assets/migrated/istock-000058035314-large-3a24820e.jpg";
+
+const items = [
+  {
+    src: backcountry,
+    alt: "Piedra valley plains with pine trees and the snow-capped San Juan Mountains in the distance.",
+    links: [{ href: "https://visitpagosasprings.com/index.php?section=things-to-do-activities&subcategory_id=25", label: "Pagosa backcountry" }],
+  },
+  {
+    src: town,
+    alt: "Pagosa Springs along the San Juan River",
+    links: [{ href: "https://www.pagosahotsprings.com/hot-springs", label: "Pagosa Hot Springs, along the San Juan River" }],
+  },
+  {
+    src: wolfCreek,
+    alt: "Wolf Creek Ski Area snowy slope with pine trees and partly cloudy skies.",
+    links: [{ href: "https://wolfcreekski.com", label: "Wolf Creek Ski Resort" }],
+  },
+  {
+    src: lake,
+    alt: "Pagosa Lake with reeds in the foreground and mountains and houses in the distance.",
+    links: [
+      { href: "https://plpoalifestyle.com/pagosa-lakes-gallery", label: "Pagosa Lakes gallery" },
+      { href: "https://visitpagosasprings.com/index.php?section=things-to-do-activities&subcategory_id=27&season=", label: "Public lake activities" },
+      { href: "https://www.plpoa.com/page/22408~365061/Lakes-and-Fishing", label: "Private lake activities" },
+    ],
+  },
+];
+---
+<section aria-labelledby="about-heading">
+  <h2 id="about-heading" class="side-title">About Pagosa Springs</h2>
+  {items.map((item) => (
+    <figure>
+      <Image src={item.src} alt={item.alt} width={720} />
+      <figcaption>
+        {item.links.map((link) => <a href={link.href}>{link.label}</a>)}
+      </figcaption>
+    </figure>
+  ))}
+</section>

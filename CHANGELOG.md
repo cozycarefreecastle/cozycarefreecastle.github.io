@@ -4,6 +4,7 @@
 
 ### Added
 
+- Look matched to the previous site: gray header with the round logo, spaced uppercase headings, Roboto Condensed and Open Sans, a side column for the newsletter sign-up (plus About Pagosa Springs on the home page), a dark footer, and a favicon.
 - Static Astro site for cozycarefreecastle.com with Interior, Exterior, Area, Seasons, Stay, and FAQ pages.
 - Season dates, blurbs, and activities; an activities section; nearby places with drive times and photos; room photos and furnishings.
 - Outbound Pagosa Springs links on the home page.
