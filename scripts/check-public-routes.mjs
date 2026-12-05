@@ -30,10 +30,10 @@ for (const entry of redirects) {
   }
 }
 
-const real = ["index.html", "interior/index.html", "exterior/index.html", "area/index.html", "seasons/index.html", "stay/index.html", "faq/index.html"];
+const real = ["404.html", "index.html", "interior/index.html", "exterior/index.html", "area/index.html", "seasons/index.html", "stay/index.html", "faq/index.html"];
 for (const rel of real) {
   const html = await text(rel);
-  if (html.includes("$")) errors.push(`dollar amount in ${rel}`);
+  if (html.replace(/<script[\s\S]*?<\/script>/gi, "").includes("$")) errors.push(`dollar amount in ${rel}`);
   const anchors = [...html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)];
   for (const match of anchors) {
     const attrs = match[1];
@@ -48,25 +48,29 @@ const stay = await text("stay/index.html");
 if (!/when the property is listed/i.test(stay)) errors.push("stay page missing listing sentence");
 if (/available now|vacant|for rent now/i.test(stay)) errors.push("stay page claims a vacancy");
 
-const weekday = "(?:mon|tues|wednes|thurs|fri|satur|sun)days?";
-const trash = "(?:trash|pick[- ]?up)";
-const gap = "\\W+(?:\\w+\\W+){0,3}?";
-const tenantOnly = [
-  /password/i,
-  /passcode/i,
-  /\bSSID\b/i,
-  /door\s+code/i,
-  /keypad\s+code/i,
-  new RegExp(`\\b${trash}\\b${gap}${weekday}\\b`, "i"),
-  new RegExp(`\\b${weekday}\\b${gap}${trash}\\b`, "i"),
-];
+const weekday = /\b(?:mon|tues|wednes|thurs|fri|satur|sun)days?\b/i;
+const trash = /\btrash\b|\bpick(?:ed|s)?[- ]?up\b/i;
+const tenantOnly = [/password/i, /passcode/i, /\bSSID\b/i, /door\s+code/i, /keypad\s+code/i];
+
+/** Visible text plus alt, title and meta content, cut into sentences and blocks. */
+function sentences(html) {
+  const attributes = [...html.matchAll(/\b(?:alt|title|content)="([^"]*)"/gi)].map((match) => match[1]);
+  const visible = html
+    .replace(/\s+/g, " ")
+    .replace(/<\/?(?:p|li|h[1-6]|div|ul|ol|article|section|title|br|tr)\b[^>]*>/gi, "\n")
+    .replace(/<[^>]+>/g, " ");
+  return [...visible.split("\n"), ...attributes].flatMap((block) => block.split(/(?<=[.!?])\s+/));
+}
+
 const built = (await readdir(dist, { recursive: true }))
   .filter((rel) => rel.endsWith(".html") && !stubRels.has(rel));
 for (const rel of built) {
   const html = await text(rel);
-  const visible = html.replace(/<[^>]+>/g, " ");
   for (const pattern of tenantOnly) {
-    if (pattern.test(html) || pattern.test(visible)) errors.push(`tenant-only detail ${pattern} in ${rel}`);
+    if (pattern.test(html)) errors.push(`tenant-only detail ${pattern} in ${rel}`);
+  }
+  for (const sentence of sentences(html)) {
+    if (trash.test(sentence) && weekday.test(sentence)) errors.push(`trash pickup day in ${rel}: ${sentence.trim()}`);
   }
 }
 

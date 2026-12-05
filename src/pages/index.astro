@@ -1,10 +1,10 @@
 ---
 import { BOOK_URL } from "../lib/site";
 import Base from "../layouts/Base.astro";
-import frontYard from "../assets/migrated/00a1145-hdr-copy-66184b80.jpg";
-import greatHall from "../assets/migrated/the-great-hall-entry-2c8d161b.jpg";
-import dining from "../assets/migrated/the-great-hall-dining-room-b79d7884.jpg";
-import northYard from "../assets/migrated/20210427-084600-09239f3a.jpg";
+import frontYard from "../assets/migrated/00a1145-hdr-copy-c315c3b5.jpg";
+import greatHall from "../assets/migrated/the-great-hall-entry-5200ad7a.jpg";
+import dining from "../assets/migrated/the-great-hall-dining-room-1505e9cf.jpg";
+import northYard from "../assets/migrated/20210427-084600-ce494f8a.jpg";
 
 const wanted = [
   { src: frontYard, alt: "Front Yard" },
@@ -23,6 +23,15 @@ const wanted = [
     See the house <a href="/interior">inside</a> and <a href="/exterior">outside</a>.
   </p>
   <p><a class="book" href={BOOK_URL} target="_blank" rel="noopener noreferrer">Book</a></p>
+  <h2>About Pagosa Springs</h2>
+  <ul>
+    <li><a href="https://visitpagosasprings.com/index.php?section=things-to-do-activities&subcategory_id=25">Pagosa backcountry</a></li>
+    <li><a href="https://www.pagosahotsprings.com/hot-springs">Pagosa Hot Springs, along the San Juan River</a></li>
+    <li><a href="https://wolfcreekski.com">Wolf Creek Ski Resort</a></li>
+    <li><a href="https://plpoalifestyle.com/pagosa-lakes-gallery">Pagosa Lakes gallery</a></li>
+    <li><a href="https://visitpagosasprings.com/index.php?section=things-to-do-activities&subcategory_id=27&season=">Public lake activities</a></li>
+    <li><a href="https://www.plpoa.com/page/22408~365061/Lakes-and-Fishing">Private lake activities</a></li>
+  </ul>
   <div class="hero-grid">
     {wanted.map((photo) => (
       <figure>

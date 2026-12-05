@@ -1,6 +1,6 @@
 # Content notes
 
-Numeric conflicts from the public Drupal pages. The house page does not pick one of these counts.
+Numeric conflicts from the public Drupal pages. The site pages do not pick one of these numbers.
 
 ## Parking and capacity
 
@@ -10,3 +10,7 @@ Numeric conflicts from the public Drupal pages. The house page does not pick one
 - FAQ amenity list: Parking for three cars and one 32 foot RV.
 - FAQ parking answer (see question text): driveway for up to six cars and an RV up to 32 feet; county-road parking prohibited.
 
+## TV sizes
+
+- FAQ — What are the Amenities of Cozy Carefree Castle?: Great Hall "56 inch 4K TV"; Solarium "50 inch 4K TV"; loft "a 42 inch HD TV".
+- Location pages: Great Hall "65\" HD TV with Roku"; Solarium "55\" HD TV with Roku"; Loft "32\" HD TV with Roku".

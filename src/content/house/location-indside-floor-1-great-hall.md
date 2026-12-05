@@ -4,9 +4,7 @@ title: "The Great Hall"
 weight: 60
 ---
 
-![Entry room with chairs & window to the left; painting & buffet table in the distance; large fireplace to the right.](../../assets/migrated/the-great-hall-entry-75734e3f.jpg)
-
-Entry room with chairs & window to the left; painting & buffet table in the distance; large fireplace to the right.
+![Entry room with chairs & window to the left; painting & buffet table in the distance; large fireplace to the right.](../../assets/migrated/the-great-hall-entry-5200ad7a.jpg)
 
 ![Entry room with painting & buffet table to the left; large fireplace in the middle; couch & dining room to the right.](../../assets/migrated/00a1057-hdr-copy-919f0172.jpg)
 
@@ -17,7 +15,7 @@ Entry room with chairs & window to the left; painting & buffet table in the dist
 In this room:
 
 - 3.1 Digital Sound System
-- 65" HD TV with Roku
+- HD TV with Roku
 - Amazon Smart Thermostat
 - Automated Lights
 - Director's Chair (×2)

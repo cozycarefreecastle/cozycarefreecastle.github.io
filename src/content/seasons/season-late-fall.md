@@ -1,7 +1,7 @@
 ---
 title: "Late Fall Season"
 weight: 110
-image: "../../assets/migrated/20210427-084600-09239f3a.jpg"
+image: "../../assets/migrated/20210427-084600-ce494f8a.jpg"
 imageAlt: "Cozy Carefree Castle north yard with light snow falling."
 ---
 

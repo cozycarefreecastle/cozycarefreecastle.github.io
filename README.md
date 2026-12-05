@@ -77,10 +77,10 @@ First-time setup:
 1. Create a GitHub repository and push this project.
 2. Under Settings → Pages, set the source to GitHub Actions.
 3. Under the same settings, set the custom domain to `cozycarefreecastle.com`. `public/CNAME` contains the same name.
-4. Point the apex at GitHub Pages (A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and the matching AAAA records if you use IPv6) and point `www` at `<owner>.github.io`.
+4. Point the apex at GitHub Pages (A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and, if you use IPv6, AAAA records `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`) and point `www` at `<owner>.github.io`.
 5. Once the certificate is issued, turn on Enforce HTTPS.
 6. After the new site is serving the domain, retire the Drupal host.
 
 The site is built for the custom domain. At `<owner>.github.io/<repo>/`, without the domain, its links and assets will not resolve.
 
-Building the project does not enable Pages or change DNS.
+Building the project does not enable Pages. DNS and the Drupal host have not been changed.
