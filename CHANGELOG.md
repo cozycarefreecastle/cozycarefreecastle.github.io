@@ -15,5 +15,6 @@
 
 ### Fixed
 
-- Removed links that did not resolve, returned 404, or led to an unrelated site; the names and photos stay.
+- Removed links that did not resolve, returned 404, or showed program source instead of a page; the names and photos stay.
+- Pointed the Chimney Rock link at the Colorado monument's interpretive association instead of a North Carolina park.
 - Corrected the altitude in meters and restored the Wikipedia credit on the Wolf Creek snowfall quotation.
