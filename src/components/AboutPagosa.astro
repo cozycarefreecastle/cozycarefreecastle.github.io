@@ -25,9 +25,9 @@ const items = [
     src: lake,
     alt: "Pagosa Lake with reeds in the foreground and mountains and houses in the distance.",
     links: [
-      { href: "https://plpoalifestyle.com/pagosa-lakes-gallery", label: "Pagosa Lakes gallery" },
+      { label: "Pagosa Lakes gallery" },
       { href: "https://visitpagosasprings.com/index.php?section=things-to-do-activities&subcategory_id=27&season=", label: "Public lake activities" },
-      { href: "https://www.plpoa.com/page/22408~365061/Lakes-and-Fishing", label: "Private lake activities" },
+      { label: "Private lake activities" },
     ],
   },
 ];
@@ -38,7 +38,7 @@ const items = [
     <figure>
       <Image src={item.src} alt={item.alt} width={720} />
       <figcaption>
-        {item.links.map((link) => <a href={link.href}>{link.label}</a>)}
+        {item.links.map((link) => (link.href ? <a href={link.href}>{link.label}</a> : <span>{link.label}</span>))}
       </figcaption>
     </figure>
   ))}

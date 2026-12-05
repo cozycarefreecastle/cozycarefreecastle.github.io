@@ -173,7 +173,8 @@ figure img, .photo, .prose img { display: block; width: 100%; height: auto; }
 .card-grid .photo { aspect-ratio: 3 / 2; object-fit: cover; }
 
 .sidebar figure img { aspect-ratio: 3 / 2; object-fit: cover; }
-.sidebar figcaption a { display: block; }
+.sidebar figcaption a,
+.sidebar figcaption span { display: block; }
 
 .newsletter { margin-bottom: 3rem; }
 .newsletter label { display: block; font-family: var(--heading-font); font-weight: 400; }

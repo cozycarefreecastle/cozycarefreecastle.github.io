@@ -12,3 +12,8 @@
 - `npm run check:routes` rejects tenant-only wording, dollar amounts, and Book links that do not go to Zillow.
 - HTML redirects from the old public Drupal paths, plus a 404 prefix fallback.
 - GitHub Actions workflow that builds `dist/` and deploys to GitHub Pages.
+
+### Fixed
+
+- Removed links that did not resolve, returned 404, or led to an unrelated site; the names and photos stay.
+- Corrected the altitude in meters and restored the Wikipedia credit on the Wolf Creek snowfall quotation.
