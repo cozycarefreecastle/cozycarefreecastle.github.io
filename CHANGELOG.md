@@ -4,7 +4,9 @@
 
 ### Added
 
-- Static Astro site for cozycarefreecastle.com with House, Area, Seasons, Stay, and FAQ pages.
+- Static Astro site for cozycarefreecastle.com with Interior, Exterior, Area, Seasons, Stay, and FAQ pages.
+- Season dates, blurbs, and activities; an activities section; nearby places with drive times and photos; room photos and furnishings.
 - Book links open the Zillow property page.
+- `npm run check:routes` rejects tenant-only wording, dollar amounts, and Book links that do not go to Zillow.
 - HTML redirects from the old public Drupal paths, plus a 404 prefix fallback.
 - GitHub Actions workflow that builds `dist/` and deploys to GitHub Pages.

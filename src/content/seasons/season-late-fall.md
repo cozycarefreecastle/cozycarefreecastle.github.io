@@ -1,6 +1,12 @@
 ---
 title: "Late Fall Season"
-weight: 10
+weight: 110
+image: "../../assets/migrated/20210427-084600-09239f3a.jpg"
+imageAlt: "Cozy Carefree Castle north yard with light snow falling."
 ---
 
-Activities named on the public page: Snowboarding, Skiing, Mountain Lion Hunting.
+October 7 to November 7.
+
+Snow Showers, Pumpkins, End of Fall Colors, End of Hunting Season.
+
+Activities: Snowboarding, Skiing, Mountain Lion Hunting.

@@ -1,6 +1,12 @@
 ---
 title: "Fall & Winter Season"
-weight: 10
+weight: 180
+image: "../../assets/migrated/aspens-at-sunset-c-0-f82ae5aa.jpg"
+imageAlt: "Aspens at Sunset"
 ---
 
-Activities named on the public page: Snowboarding, Skiing.
+September 4 to February 14.
+
+Late Summer Warmth, Early Snow Showers, Fall Colors, Hunting Season, Snow, The Holidays, Snowboarding, Skiing, Snowmobiling.
+
+Activities: Snowboarding, Skiing.

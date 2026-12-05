@@ -5,7 +5,8 @@ Static site for [cozycarefreecastle.com](https://cozycarefreecastle.com), built 
 ## Pages
 
 - `/` — introduction
-- `/house` — rooms, yards, and amenities
+- `/interior` — rooms and amenities
+- `/exterior` — yards, balcony, and parking
 - `/area` — nearby places by drive time
 - `/seasons` — seasonal stays
 - `/stay` — how a term works, and the Zillow application link
@@ -17,28 +18,69 @@ Old Drupal addresses are HTML redirect stubs (a meta refresh and `location.repla
 
 `src/content/NOTES.md` records public sentences that disagreed on parking counts.
 
-## Local
+## Run it locally
 
-Requires Node.js 22.23.4 or newer.
+You need Node.js 22.23.4 or newer and npm. Check with `node -v`. With [nvm](https://github.com/nvm-sh/nvm):
 
 ```bash
-npm install
-npm run dev
-npm run check
-npm run build
-npm run check:routes
+nvm install 22.23.4
+nvm use 22.23.4
 ```
 
-`npm run build` writes `dist/` and then the redirect stubs.
+Then, from the project root:
 
-## GitHub Pages
+```bash
+npm ci          # install the locked dependencies
+npm run dev     # start the dev server
+```
 
-This repository does not enable Pages or change DNS on its own.
+Open <http://localhost:4321/>. Pages reload as you edit. Stop the server with Ctrl+C. If port 4321 is busy, Astro prints the address it used instead.
+
+The dev server does not serve the old-URL redirect stubs, because they are written after the build. To see the site as it will be deployed:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Check before pushing
+
+```bash
+npm run check          # type and content checks
+npm run build          # writes dist/, then the redirect stubs
+npm run check:routes   # checks the built output
+```
+
+`npm run check:routes` fails on a missing page or redirect, a Book link that does not point to Zillow, a dollar amount, or tenant-only wording such as a password, a door code, or a trash pickup day.
+
+The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.com/sitemap-index.xml`. It lists the seven pages above, not the redirect stubs.
+
+## Editing content
+
+| What | Where |
+|------|-------|
+| Interior and exterior sections | `src/content/house/` (`side` picks the page, `weight` the order) |
+| Nearby places | `src/content/places/` |
+| Seasons | `src/content/seasons/` |
+| Activities | `src/content/activities/` |
+| FAQ | `src/content/faq/` |
+| Home and Stay text | `src/pages/index.astro`, `src/pages/stay.astro` |
+| Booking link and nav | `src/lib/site.ts` (the link is also in `public/404.html` and `scripts/check-public-routes.mjs`) |
+| Old-URL redirects | `src/content/redirects.json` |
+
+## Deploy to GitHub Pages
+
+The site is deployed to GitHub Pages by `.github/workflows/deploy.yml`. It builds and publishes on every push to `main`, and can also be run by hand from the Actions tab. The workflow builds only, so run the checks above before pushing.
+
+First-time setup:
 
 1. Create a GitHub repository and push this project.
 2. Under Settings → Pages, set the source to GitHub Actions.
-3. Set the custom domain to `cozycarefreecastle.com`. `public/CNAME` already contains that name.
+3. Under the same settings, set the custom domain to `cozycarefreecastle.com`. `public/CNAME` contains the same name.
 4. Point the apex at GitHub Pages (A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and the matching AAAA records if you use IPv6) and point `www` at `<owner>.github.io`.
-5. After the new site is serving the domain, retire the Drupal host.
+5. Once the certificate is issued, turn on Enforce HTTPS.
+6. After the new site is serving the domain, retire the Drupal host.
 
-DNS and the Drupal host were not changed by the build.
+The site is built for the custom domain. At `<owner>.github.io/<repo>/`, without the domain, its links and assets will not resolve.
+
+Building the project does not enable Pages or change DNS.

@@ -33,47 +33,47 @@
   },
   {
     "from": "/amenities",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/automated-rooftop-snow-melting",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/furnace/1",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/furnace/2",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/great-hall-lights",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/keypad",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/seasonal-automatic-irrigation",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/smart-thermostat",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/water-heater",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/weekly-trash-service",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/amenity/wifi",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/book",
@@ -85,75 +85,75 @@
   },
   {
     "from": "/location/back-yard",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/location/balcony",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/location/front-yard",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/location/indside/floor/1/great-hall",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/1/bath",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/1/dining-room",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/1/kitchen",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/1/laundry",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/1/stairway",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/2/bath",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/2/mini",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/2/retreat",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/2/solarium",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/2/suite",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/inside/floor/3/loft",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/location/north-yard",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/location/south-yard",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/locations",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/1",
@@ -165,43 +165,43 @@
   },
   {
     "from": "/node/100",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/101",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/102",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/103",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/104",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/105",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/106",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/107",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/108",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/109",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/11",
@@ -209,67 +209,67 @@
   },
   {
     "from": "/node/110",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/111",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/112",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/113",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/114",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/115",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/116",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/117",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/118",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/119",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/120",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/121",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/122",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/123",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/124",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/125",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/127",
@@ -281,27 +281,27 @@
   },
   {
     "from": "/node/130",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/node/132",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/node/133",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/node/134",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/node/135",
-    "to": "/house"
+    "to": "/exterior"
   },
   {
     "from": "/node/136",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/14",
@@ -433,15 +433,15 @@
   },
   {
     "from": "/node/531",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/532",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/533",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/534",
@@ -456,16 +456,36 @@
     "to": "/area"
   },
   {
+    "from": "/node/537",
+    "to": "/seasons"
+  },
+  {
     "from": "/node/538",
     "to": "/area"
   },
   {
+    "from": "/node/539",
+    "to": "/seasons"
+  },
+  {
     "from": "/node/54",
-    "to": "/"
+    "to": "/area"
   },
   {
     "from": "/node/540",
     "to": "/area"
+  },
+  {
+    "from": "/node/541",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/542",
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/543",
+    "to": "/seasons"
   },
   {
     "from": "/node/544",
@@ -481,7 +501,7 @@
   },
   {
     "from": "/node/549",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/55",
@@ -489,27 +509,47 @@
   },
   {
     "from": "/node/553",
-    "to": "/"
+    "to": "/interior"
+  },
+  {
+    "from": "/node/555",
+    "to": "/interior"
+  },
+  {
+    "from": "/node/557",
+    "to": "/interior"
   },
   {
     "from": "/node/56",
     "to": "/area"
   },
   {
+    "from": "/node/560",
+    "to": "/interior"
+  },
+  {
+    "from": "/node/563",
+    "to": "/interior"
+  },
+  {
     "from": "/node/565",
-    "to": "/house"
+    "to": "/interior"
   },
   {
     "from": "/node/566",
-    "to": "/house"
+    "to": "/interior"
+  },
+  {
+    "from": "/node/568",
+    "to": "/interior"
   },
   {
     "from": "/node/570",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/572",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/58",
@@ -517,7 +557,7 @@
   },
   {
     "from": "/node/59",
-    "to": "/"
+    "to": "/seasons"
   },
   {
     "from": "/node/6",
@@ -525,7 +565,11 @@
   },
   {
     "from": "/node/60",
-    "to": "/"
+    "to": "/seasons"
+  },
+  {
+    "from": "/node/61",
+    "to": "/seasons"
   },
   {
     "from": "/node/62",
@@ -533,7 +577,7 @@
   },
   {
     "from": "/node/63",
-    "to": "/"
+    "to": "/seasons"
   },
   {
     "from": "/node/64",
@@ -545,19 +589,19 @@
   },
   {
     "from": "/node/66",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/67",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/68",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/69",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/7",
@@ -565,71 +609,79 @@
   },
   {
     "from": "/node/70",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/71",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/72",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/73",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/74",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/75",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/77",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/78",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/79",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/8",
     "to": "/seasons"
   },
   {
+    "from": "/node/80",
+    "to": "/interior"
+  },
+  {
+    "from": "/node/81",
+    "to": "/interior"
+  },
+  {
     "from": "/node/82",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/83",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/85",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/86",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/87",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/88",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/89",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/9",
@@ -637,43 +689,43 @@
   },
   {
     "from": "/node/90",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/91",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/92",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/93",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/94",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/95",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/96",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/97",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/98",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/node/99",
-    "to": "/"
+    "to": "/interior"
   },
   {
     "from": "/season/early-fall",

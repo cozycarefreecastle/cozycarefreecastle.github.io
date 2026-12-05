@@ -121,11 +121,20 @@ figcaption, .section {
 .place-list { list-style: none; padding: 0; }
 .place-list li {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0 1rem;
   padding: 0.55rem 0;
   border-bottom: 1px solid var(--line);
 }
+
+.place-note { flex-basis: 100%; }
+.place-list li { align-items: center; }
+.place-list li > span:first-of-type { flex: 1; }
+.thumb { width: 7rem; height: 4.75rem; object-fit: cover; }
+.photo { display: block; width: 100%; height: auto; }
+.card-grid { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); }
+.card-grid .photo { aspect-ratio: 3 / 2; object-fit: cover; }
 
 .site-footer {
   background: var(--pine);

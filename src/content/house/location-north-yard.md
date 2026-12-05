@@ -1,4 +1,5 @@
 ---
+side: exterior
 title: "The North Yard"
 weight: 20
 ---

@@ -1,4 +1,5 @@
 ---
+side: exterior
 title: "The South Yard"
 weight: 30
 ---

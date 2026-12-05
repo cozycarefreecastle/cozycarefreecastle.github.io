@@ -8,10 +8,15 @@
       const rules = [
         ["/book", "/stay"],
         ["/frequently-asked-questions", "/faq"],
-        ["/locations", "/house"],
-        ["/location", "/house"],
-        ["/amenities", "/house"],
-        ["/amenity", "/house"],
+        ["/location/back-yard", "/exterior"],
+        ["/location/balcony", "/exterior"],
+        ["/location/front-yard", "/exterior"],
+        ["/location/north-yard", "/exterior"],
+        ["/location/south-yard", "/exterior"],
+        ["/locations", "/interior"],
+        ["/location", "/interior"],
+        ["/amenities", "/interior"],
+        ["/amenity", "/interior"],
         ["/venues", "/area"],
         ["/venue", "/area"],
         ["/seasons", "/seasons"],
@@ -30,7 +35,8 @@
       <p>That address is not on this site.</p>
       <ul>
         <li><a href="/">Home</a></li>
-        <li><a href="/house">House</a></li>
+        <li><a href="/interior">Interior</a></li>
+        <li><a href="/exterior">Exterior</a></li>
         <li><a href="/area">Area</a></li>
         <li><a href="/seasons">Seasons</a></li>
         <li><a href="/stay">Stay</a></li>

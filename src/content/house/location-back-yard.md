@@ -1,4 +1,5 @@
 ---
+side: exterior
 title: "The Back Yard"
 weight: 40
 ---

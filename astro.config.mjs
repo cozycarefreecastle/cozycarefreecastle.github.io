@@ -3,7 +3,8 @@ import sitemap from "@astrojs/sitemap";
 
 const consolidated = new Set([
   "/",
-  "/house/",
+  "/interior/",
+  "/exterior/",
   "/area/",
   "/seasons/",
   "/stay/",

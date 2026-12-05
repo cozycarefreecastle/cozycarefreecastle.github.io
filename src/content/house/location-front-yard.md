@@ -1,4 +1,5 @@
 ---
+side: exterior
 title: "The Front Yard"
 weight: 10
 ---

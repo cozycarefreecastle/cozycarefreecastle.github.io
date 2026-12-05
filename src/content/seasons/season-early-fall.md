@@ -1,6 +1,12 @@
 ---
 title: "Early Fall Season"
-weight: 10
+weight: 100
+image: "../../assets/migrated/aspens-at-sunset-c-0-f82ae5aa.jpg"
+imageAlt: "Aspens at Sunset"
 ---
 
-Activities named on the public page: Kayaking.
+September 4 to October 5.
+
+Late Summer Warmth, Chance of Snow, Fall Colors, Hunting Season.
+
+Activities: Kayaking.

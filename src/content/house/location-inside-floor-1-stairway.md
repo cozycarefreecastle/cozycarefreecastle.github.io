@@ -1,4 +1,5 @@
 ---
+side: interior
 title: "Lower Stairway"
 weight: 100
 ---
