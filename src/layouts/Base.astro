@@ -3,6 +3,8 @@ import "../styles/global.css";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import NewsletterForm from "../components/NewsletterForm.astro";
+import BookBlock from "../components/BookBlock.astro";
+import BookBanner from "../components/BookBanner.astro";
 interface Props {
   title: string;
   description: string;
@@ -26,11 +28,13 @@ const full = title.includes("Cozy Carefree Castle") ? title : `${title} | Cozy C
   </head>
   <body>
     <SiteHeader />
+    <BookBanner />
     <div class="wrap page">
       <main id="main" class="content">
         <slot />
       </main>
       <aside class="sidebar" aria-label="More">
+        <BookBlock />
         <NewsletterForm />
         <slot name="sidebar" />
       </aside>

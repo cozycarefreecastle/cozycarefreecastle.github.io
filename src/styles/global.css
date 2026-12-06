@@ -123,7 +123,28 @@ a:hover { color: var(--strong); text-decoration-color: currentColor; }
   background: var(--link);
   box-shadow: 0 4px 8px rgba(28, 56, 72, 0.15);
 }
-.nav .button { padding: 0.7rem 1.1rem; font-size: 0.75rem; margin-left: 0.35rem; }
+.nav .button { display: none; padding: 0.7rem 1.1rem; font-size: 0.75rem; margin-left: 0.35rem; }
+
+/* Narrow screens: a sticky booking strip stands in for the header button. */
+.book-banner {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--header);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.12);
+  font-family: var(--heading-font);
+  font-size: 1.0625rem;
+  line-height: 1.25;
+}
+.book-banner .button { flex: none; padding: 0.75rem 1.1rem; font-size: 0.8125rem; }
+html { scroll-padding-top: 4.5rem; }
 
 /* Page: main column with a side column; one column on small screens. */
 .page {
@@ -176,6 +197,7 @@ figure img, .photo, .prose img { display: block; width: 100%; height: auto; }
 .sidebar figcaption a,
 .sidebar figcaption span { display: block; }
 
+.book-block,
 .newsletter { margin-bottom: 3rem; }
 .newsletter label { display: block; font-family: var(--heading-font); font-weight: 400; }
 .newsletter input[type="email"] {
@@ -209,6 +231,9 @@ figure img, .photo, .prose img { display: block; width: 100%; height: auto; }
 .site-footer :focus-visible { outline-color: #ffffff; }
 
 @media (min-width: 62rem) {
+  .book-banner { display: none; }
+  .nav .button { display: inline-block; }
+  html { scroll-padding-top: 0; }
   .page {
     grid-template-columns: minmax(0, 1fr) 22.5rem;
     gap: 4rem;
