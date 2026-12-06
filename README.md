@@ -8,7 +8,6 @@ Static site for [cozycarefreecastle.com](https://cozycarefreecastle.com), built 
 - `/interior` — rooms and amenities
 - `/exterior` — yards, balcony, and parking
 - `/area` — nearby places by drive time
-- `/stay` — how a term works, and the Zillow application link
 - `/faq` — public questions
 
 Every control labeled Book opens the same Zillow property page. That listing is the application page when the house is offered again. The site does not claim a current vacancy.
@@ -61,9 +60,9 @@ The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.c
 | Interior and exterior sections | `src/content/house/` (`side` picks the page, `weight` the order) |
 | Nearby places | `src/content/places/` |
 | FAQ | `src/content/faq/` |
-| Home and Stay text | `src/pages/index.astro`, `src/pages/stay.astro` |
+| Home text | `src/pages/index.astro` |
 | Booking link and nav | `src/lib/site.ts` (the link is also in `public/404.html` and `scripts/check-public-routes.mjs`) |
-| Booking summary at the top of the side column (keep in step with the Stay page); the season it names comes from `src/lib/season.ts` (spring Mar–May, summer Jun–Aug, fall Sep–Nov, winter Dec–Feb, by the date in Colorado) | `src/components/BookBlock.astro` |
+| Booking summary at the top of the side column; the season it names comes from `src/lib/season.ts` (spring Mar–May, summer Jun–Aug, fall Sep–Nov, winter Dec–Feb, by the date in Colorado) | `src/components/BookBlock.astro` |
 | LittleTown.Pro ad below the Book block | `src/components/LittleTownAd.astro` |
 | Booking banner on narrow screens | `src/components/BookBanner.astro` |
 | Home side column (About Pagosa Springs) | `src/components/AboutPagosa.astro` |

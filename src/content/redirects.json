@@ -1,35 +1,35 @@
 [
   {
     "from": "/activity/big-game-hunting",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/activity/disc-golf",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/activity/kayaking",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/activity/mountain-lion-hunting",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/activity/sheep-hunting",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/activity/skiing",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/activity/small-game-hunting",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/activity/snowboarding",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/amenities",
@@ -77,7 +77,7 @@
   },
   {
     "from": "/book",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/frequently-asked-questions",
@@ -157,11 +157,11 @@
   },
   {
     "from": "/node/1",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/10",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/100",
@@ -205,7 +205,7 @@
   },
   {
     "from": "/node/11",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/110",
@@ -277,7 +277,7 @@
   },
   {
     "from": "/node/13",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/130",
@@ -305,15 +305,15 @@
   },
   {
     "from": "/node/14",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/15",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/16",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/17",
@@ -325,7 +325,7 @@
   },
   {
     "from": "/node/2",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/21",
@@ -333,7 +333,7 @@
   },
   {
     "from": "/node/3",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/36",
@@ -349,7 +349,7 @@
   },
   {
     "from": "/node/4",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/40",
@@ -393,7 +393,7 @@
   },
   {
     "from": "/node/5",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/50",
@@ -409,23 +409,23 @@
   },
   {
     "from": "/node/525",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/526",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/527",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/528",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/529",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/53",
@@ -457,7 +457,7 @@
   },
   {
     "from": "/node/537",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/538",
@@ -465,7 +465,7 @@
   },
   {
     "from": "/node/539",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/54",
@@ -477,15 +477,15 @@
   },
   {
     "from": "/node/541",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/542",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/543",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/544",
@@ -493,11 +493,11 @@
   },
   {
     "from": "/node/545",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/546",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/549",
@@ -557,19 +557,19 @@
   },
   {
     "from": "/node/59",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/6",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/60",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/61",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/62",
@@ -577,7 +577,7 @@
   },
   {
     "from": "/node/63",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/64",
@@ -605,7 +605,7 @@
   },
   {
     "from": "/node/7",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/70",
@@ -645,7 +645,7 @@
   },
   {
     "from": "/node/8",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/80",
@@ -685,7 +685,7 @@
   },
   {
     "from": "/node/9",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/node/90",
@@ -729,83 +729,87 @@
   },
   {
     "from": "/season/early-fall",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/early-spring",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/early-summer",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/early-winter",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/fall",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/late-fall",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/late-spring",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/late-summer",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/late-winter",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/mid-spring",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/mid-summer",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/mid-winter",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/spring",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/spring-and-summer",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/spring-summer-and-fall",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/summer",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/winter",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/season/winter-and-spring",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/seasons",
-    "to": "/stay"
+    "to": "/"
   },
   {
     "from": "/seasons/fall-and-winter",
-    "to": "/stay"
+    "to": "/"
+  },
+  {
+    "from": "/stay",
+    "to": "/"
   },
   {
     "from": "/venue/chimney-rock",

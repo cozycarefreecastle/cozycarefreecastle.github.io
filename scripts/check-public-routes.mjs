@@ -4,7 +4,7 @@ import path from "node:path";
 const root = path.resolve(import.meta.dirname, "..");
 const dist = path.join(root, "dist");
 const zillow = "https://www.zillow.com/homes/126-Carefree-Pl-Pagosa-Springs,-CO-81147_rb";
-const pages = ["index.html", "interior/index.html", "exterior/index.html", "area/index.html", "stay/index.html", "faq/index.html", "404.html"];
+const pages = ["index.html", "interior/index.html", "exterior/index.html", "area/index.html", "faq/index.html", "404.html"];
 const errors = [];
 
 async function text(rel) {
@@ -30,7 +30,7 @@ for (const entry of redirects) {
   }
 }
 
-const real = ["404.html", "index.html", "interior/index.html", "exterior/index.html", "area/index.html", "stay/index.html", "faq/index.html"];
+const real = ["404.html", "index.html", "interior/index.html", "exterior/index.html", "area/index.html", "faq/index.html"];
 for (const rel of real) {
   const html = await text(rel);
   if (html.replace(/<script[\s\S]*?<\/script>/gi, "").includes("$")) errors.push(`dollar amount in ${rel}`);
@@ -44,9 +44,11 @@ for (const rel of real) {
   }
 }
 
-const stay = await text("stay/index.html");
-if (!/when the property is listed/i.test(stay)) errors.push("stay page missing listing sentence");
-if (/available now|vacant|for rent now/i.test(stay)) errors.push("stay page claims a vacancy");
+const home = await text("index.html");
+if (!/listing may be absent when the house is not being offered for rent/i.test(home)) errors.push("home page Book block missing the listing sentence");
+for (const rel of real) {
+  if (/available now|vacant|for rent now/i.test(await text(rel))) errors.push(`${rel} claims a vacancy`);
+}
 
 const weekday = /\b(?:mon|tues|wednes|thurs|fri|satur|sun)days?\b/i;
 const trash = /\btrash\b|\bpick(?:ed|s)?[- ]?up\b/i;
