@@ -6,8 +6,8 @@
 
 - A Book summary at the top of the side column, and on narrow screens a sticky "Book Cozy Carefree Castle today!" banner in place of the header's Book button.
 - Look matched to the previous site: gray header with the round logo, spaced uppercase headings, Roboto Condensed and Open Sans, a side column for the newsletter sign-up (plus About Pagosa Springs on the home page), a dark footer, and a favicon.
-- Static Astro site for cozycarefreecastle.com with Interior, Exterior, Area, Seasons, Stay, and FAQ pages.
-- Season dates, blurbs, and activities; an activities section; nearby places with drive times and photos; room photos and furnishings.
+- Static Astro site for cozycarefreecastle.com with Interior, Exterior, Area, Stay, and FAQ pages.
+- Nearby places with drive times and photos; room photos and furnishings.
 - Outbound Pagosa Springs links on the home page.
 - Book links open the Zillow property page.
 - `npm run check:routes` rejects tenant-only wording, dollar amounts, and Book links that do not go to Zillow.
@@ -16,6 +16,6 @@
 
 ### Fixed
 
-- Removed links that did not resolve, returned 404, or showed program source instead of a page; the names and photos stay.
+- Removed links that did not resolve or returned 404; the names and photos stay.
 - Pointed the Chimney Rock link at the Colorado monument's interpretive association instead of a North Carolina park.
 - Corrected the altitude in meters and restored the Wikipedia credit on the Wolf Creek snowfall quotation.

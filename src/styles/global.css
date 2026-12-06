@@ -184,15 +184,6 @@ figure img, .photo, .prose img { display: block; width: 100%; height: auto; }
 .place-list { list-style: none; padding: 0; }
 .place-list li { margin-bottom: 2.25rem; }
 
-.card-grid {
-  list-style: none;
-  padding: 0;
-  display: grid;
-  gap: 1.5rem 1rem;
-  grid-template-columns: repeat(auto-fill, minmax(min(12rem, 100%), 1fr));
-}
-.card-grid .photo { aspect-ratio: 3 / 2; object-fit: cover; }
-
 .sidebar figure img { aspect-ratio: 3 / 2; object-fit: cover; }
 .sidebar figcaption a,
 .sidebar figcaption span { display: block; }

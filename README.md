@@ -8,7 +8,6 @@ Static site for [cozycarefreecastle.com](https://cozycarefreecastle.com), built 
 - `/interior` — rooms and amenities
 - `/exterior` — yards, balcony, and parking
 - `/area` — nearby places by drive time
-- `/seasons` — seasonal stays
 - `/stay` — how a term works, and the Zillow application link
 - `/faq` — public questions
 
@@ -53,7 +52,7 @@ npm run check:routes   # checks the built output
 
 `npm run check:routes` fails on a missing page or redirect, a Book link that does not point to Zillow, a dollar amount, or tenant-only wording such as a password, a door code, or a trash pickup day.
 
-The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.com/sitemap-index.xml`. It lists the seven pages above, not the redirect stubs.
+The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.com/sitemap-index.xml`. It lists the six pages above, not the redirect stubs.
 
 ## Editing content
 
@@ -61,8 +60,6 @@ The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.c
 |------|-------|
 | Interior and exterior sections | `src/content/house/` (`side` picks the page, `weight` the order) |
 | Nearby places | `src/content/places/` |
-| Seasons | `src/content/seasons/` |
-| Activities | `src/content/activities/` |
 | FAQ | `src/content/faq/` |
 | Home and Stay text | `src/pages/index.astro`, `src/pages/stay.astro` |
 | Booking link and nav | `src/lib/site.ts` (the link is also in `public/404.html` and `scripts/check-public-routes.mjs`) |
