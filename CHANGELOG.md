@@ -4,6 +4,7 @@
 
 ### Added
 
+- A LittleTown.Pro ad below the Book block in the side column.
 - A Book summary at the top of the side column, and on narrow screens a sticky "Book Cozy Carefree Castle today!" banner in place of the header's Book button.
 - Look matched to the previous site: gray header with the round logo, spaced uppercase headings, Roboto Condensed and Open Sans, a side column for the newsletter sign-up (plus About Pagosa Springs on the home page), a dark footer, and a favicon.
 - Static Astro site for cozycarefreecastle.com with Interior, Exterior, Area, Stay, and FAQ pages.
@@ -13,6 +14,10 @@
 - `npm run check:routes` rejects tenant-only wording, dollar amounts, and Book links that do not go to Zillow.
 - HTML redirects from the old public Drupal paths, plus a 404 prefix fallback.
 - GitHub Actions workflow that builds `dist/` and deploys to GitHub Pages.
+
+### Changed
+
+- The Book block now states the 30-day minimum and, using the date in Colorado, suggests a stay for the current season. It no longer mentions a maximum stay.
 
 ### Fixed
 

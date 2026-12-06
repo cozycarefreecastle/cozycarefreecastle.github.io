@@ -4,6 +4,7 @@ import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import NewsletterForm from "../components/NewsletterForm.astro";
 import BookBlock from "../components/BookBlock.astro";
+import LittleTownAd from "../components/LittleTownAd.astro";
 import BookBanner from "../components/BookBanner.astro";
 interface Props {
   title: string;
@@ -35,6 +36,7 @@ const full = title.includes("Cozy Carefree Castle") ? title : `${title} | Cozy C
       </main>
       <aside class="sidebar" aria-label="More">
         <BookBlock />
+        <LittleTownAd />
         <NewsletterForm />
         <slot name="sidebar" />
       </aside>

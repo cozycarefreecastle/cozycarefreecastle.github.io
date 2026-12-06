@@ -189,6 +189,7 @@ figure img, .photo, .prose img { display: block; width: 100%; height: auto; }
 .sidebar figcaption span { display: block; }
 
 .book-block,
+.ad-block,
 .newsletter { margin-bottom: 3rem; }
 .newsletter label { display: block; font-family: var(--heading-font); font-weight: 400; }
 .newsletter input[type="email"] {
