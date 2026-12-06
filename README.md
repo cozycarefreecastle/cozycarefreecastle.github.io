@@ -7,7 +7,7 @@ Static site for [cozycarefreecastle.com](https://cozycarefreecastle.com), built 
 - `/` — introduction
 - `/interior` — rooms and amenities
 - `/exterior` — yards, balcony, and parking
-- `/area` — nearby places by drive time
+- `/nearby` — nearby places by drive time
 - `/faq` — public questions
 
 Every control labeled Book opens the same Zillow property page. That listing is the application page when the house is offered again. The site does not claim a current vacancy.

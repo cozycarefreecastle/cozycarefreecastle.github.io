@@ -5,6 +5,6 @@ export const BOOK_URL =
 export const NAV = [
   { href: "/interior", label: "Interior" },
   { href: "/exterior", label: "Exterior" },
-  { href: "/area", label: "Area" },
+  { href: "/nearby", label: "Nearby" },
   { href: "/faq", label: "FAQ" },
 ] as const;

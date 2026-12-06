@@ -5,7 +5,7 @@ const consolidated = new Set([
   "/",
   "/interior/",
   "/exterior/",
-  "/area/",
+  "/nearby/",
   "/faq/",
 ]);
 

@@ -317,11 +317,11 @@
   },
   {
     "from": "/node/17",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/19",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/2",
@@ -329,7 +329,7 @@
   },
   {
     "from": "/node/21",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/3",
@@ -337,15 +337,15 @@
   },
   {
     "from": "/node/36",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/38",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/39",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/4",
@@ -353,43 +353,43 @@
   },
   {
     "from": "/node/40",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/41",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/42",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/43",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/44",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/45",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/46",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/47",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/48",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/49",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/5",
@@ -397,15 +397,15 @@
   },
   {
     "from": "/node/50",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/51",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/52",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/525",
@@ -429,7 +429,7 @@
   },
   {
     "from": "/node/53",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/531",
@@ -445,15 +445,15 @@
   },
   {
     "from": "/node/534",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/535",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/536",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/537",
@@ -461,7 +461,7 @@
   },
   {
     "from": "/node/538",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/539",
@@ -469,11 +469,11 @@
   },
   {
     "from": "/node/54",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/540",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/541",
@@ -489,7 +489,7 @@
   },
   {
     "from": "/node/544",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/545",
@@ -505,7 +505,7 @@
   },
   {
     "from": "/node/55",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/553",
@@ -521,7 +521,7 @@
   },
   {
     "from": "/node/56",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/560",
@@ -553,7 +553,7 @@
   },
   {
     "from": "/node/58",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/59",
@@ -573,7 +573,7 @@
   },
   {
     "from": "/node/62",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/63",
@@ -581,11 +581,11 @@
   },
   {
     "from": "/node/64",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/65",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/node/66",
@@ -813,134 +813,138 @@
   },
   {
     "from": "/venue/chimney-rock",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/city-market",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/cloman-park",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/coyote-hill",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/cumbres-toltec-steam-train-chama",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/durango-airport",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/echo-canyon-reservoir",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/great-sand-dunes",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/hatcher-lake",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/higher-grounds-coffee",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/mesa-verde",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/navajo-lake-marina",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/navajo-state-park",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/overlook-hot-springs",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/pagosa-hot-springs-resort",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/pagosa-lake",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/pagosa-lakes-rec-center",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/pagosa-springs-center-for-the-arts",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/pagosa-springs-golf-club",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/parelli-ranch",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/piedra-falls",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/piedra-river-valley",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/reservoir-hill",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/river-center-park",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/san-juan-river",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/stephens-pagosa-springs-airport",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/town-park",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/walmart",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/williams-creek-reservoir",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/wolf-creek",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/wolf-creek-ski-area",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venue/yamaguchi-park",
-    "to": "/area"
+    "to": "/nearby"
   },
   {
     "from": "/venues",
-    "to": "/area"
+    "to": "/nearby"
+  },
+  {
+    "from": "/area",
+    "to": "/nearby"
   }
 ]

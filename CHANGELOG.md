@@ -8,7 +8,7 @@
 - A LittleTown.Pro ad below the Book block in the side column.
 - A Book summary at the top of the side column, and on narrow screens a sticky "Book Cozy Carefree Castle today!" banner in place of the header's Book button.
 - Look matched to the previous site: gray header with the round logo, spaced uppercase headings, Roboto Condensed and Open Sans, a side column for the newsletter sign-up (plus About Pagosa Springs on the home page), a dark footer, and a favicon.
-- Static Astro site for cozycarefreecastle.com with Interior, Exterior, Area, and FAQ pages.
+- Static Astro site for cozycarefreecastle.com with Interior, Exterior, Nearby, and FAQ pages.
 - Nearby places with drive times and photos; room photos and furnishings.
 - Outbound Pagosa Springs links on the home page.
 - Book links open the Zillow property page.
@@ -18,6 +18,7 @@
 
 ### Changed
 
+- The Area page is now Nearby, at `/nearby`. The old `/area` address redirects to it.
 - The FAQ says the minimum stay is 30 days with no maximum, replacing the one-season limit.
 - The Book block now states the 30-day minimum and, using the date in Colorado, suggests a stay for the current season. It no longer mentions a maximum stay.
 
