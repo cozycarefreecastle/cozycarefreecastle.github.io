@@ -4,6 +4,7 @@
 
 ### Added
 
+- The deploy workflow runs the type check, build and route checks on pushes to `main` and `dev` and on pull requests, and publishes only from `main`; `robots.txt` names the sitemap; `npm run check:routes` also verifies internal links and assets, the canonical and sitemap host, `CNAME` and `.nojekyll`.
 - A LittleTown.Pro ad below the Book block in the side column.
 - A Book summary at the top of the side column, and on narrow screens a sticky "Book Cozy Carefree Castle today!" banner in place of the header's Book button.
 - Look matched to the previous site: gray header with the round logo, spaced uppercase headings, Roboto Condensed and Open Sans, a side column for the newsletter sign-up (plus About Pagosa Springs on the home page), a dark footer, and a favicon.
@@ -22,6 +23,7 @@
 
 ### Fixed
 
+- Updated Astro to 7.4.14 to clear a moderate security advisory.
 - Removed links that did not resolve or returned 404; the names and photos stay.
 - Pointed the Chimney Rock link at the Colorado monument's interpretive association instead of a North Carolina park.
 - Corrected the altitude in meters and restored the Wikipedia credit on the Wolf Creek snowfall quotation.

@@ -1,4 +1,4 @@
-import { readdir, readFile } from "node:fs/promises";
+import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, "..");
@@ -73,6 +73,53 @@ for (const rel of built) {
     if (trash.test(sentence) && weekday.test(sentence)) errors.push(`trash pickup day in ${rel}: ${sentence.trim()}`);
   }
 }
+
+const host = "https://cozycarefreecastle.com";
+
+async function exists(file) {
+  try {
+    return (await stat(file)).isFile();
+  } catch {
+    return false;
+  }
+}
+
+/** True when a local URL path points at a file GitHub Pages would serve. */
+async function resolves(from, ref) {
+  let pathname = decodeURIComponent(ref.split(/[?#]/)[0]);
+  if (!pathname) return true;
+  pathname = pathname.startsWith("/") ? pathname : path.posix.join(path.posix.dirname(`/${from}`), pathname);
+  const target = path.join(dist, pathname);
+  if (pathname.endsWith("/")) return exists(path.join(target, "index.html"));
+  return (await exists(target)) || (await exists(path.join(target, "index.html")));
+}
+
+const references = /\b(href|src|srcset)="([^"]*)"/gi;
+for (const rel of built) {
+  const html = await text(rel);
+  for (const [, attribute, value] of html.matchAll(references)) {
+    const parts = attribute.toLowerCase() === "srcset" ? value.split(",").map((part) => part.trim().split(/\s+/)[0]) : [value];
+    for (const part of parts) {
+      if (!part || /^(?:#|mailto:|tel:|data:|javascript:)/i.test(part)) continue;
+      if (/^https?:\/\/(?:localhost|127\.0\.0\.1|[^/]*\.github\.io)\b/i.test(part)) errors.push(`${part} in ${rel} points at a development or github.io address`);
+      const local = part.startsWith(host) ? part.slice(host.length) || "/" : /^[a-z][a-z0-9+.-]*:|^\/\//i.test(part) ? undefined : part;
+      if (local !== undefined && !(await resolves(rel, local))) errors.push(`broken local reference ${part} in ${rel}`);
+    }
+  }
+  const canonical = html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]*)"/i)?.[1];
+  if (canonical !== undefined && !canonical.startsWith(`${host}/`)) errors.push(`canonical ${canonical} in ${rel} is not on ${host}`);
+}
+
+const cname = (await readFile(path.join(dist, "CNAME"), "utf8").catch(() => "")).trim();
+if (cname !== "cozycarefreecastle.com") errors.push(`dist/CNAME is "${cname}", expected cozycarefreecastle.com`);
+if (!(await exists(path.join(dist, ".nojekyll")))) errors.push("missing dist/.nojekyll");
+
+for (const sitemap of (await readdir(dist)).filter((name) => /^sitemap.*\.xml$/.test(name))) {
+  for (const [, loc] of (await text(sitemap)).matchAll(/<loc>([^<]*)<\/loc>/g)) {
+    if (!loc.startsWith(`${host}/`)) errors.push(`${sitemap} lists ${loc}, which is not on ${host}`);
+  }
+}
+if (!/^Sitemap: https:\/\/cozycarefreecastle\.com\/sitemap-index\.xml$/m.test(await text("robots.txt"))) errors.push("robots.txt does not name the sitemap");
 
 if (errors.length) {
   console.error(errors.join("\n"));

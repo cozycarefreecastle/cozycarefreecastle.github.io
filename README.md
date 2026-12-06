@@ -50,7 +50,7 @@ npm run build          # writes dist/, then the redirect stubs
 npm run check:routes   # checks the built output
 ```
 
-`npm run check:routes` fails on a missing page or redirect, a Book link that does not point to Zillow, a dollar amount, or tenant-only wording such as a password, a door code, or a trash pickup day.
+`npm run check:routes` fails on a missing page or redirect, a Book link that does not point to Zillow, a dollar amount, tenant-only wording such as a password, a door code, or a trash pickup day, a broken local link or image, a canonical or sitemap address off the domain, or a changed `CNAME`.
 
 The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.com/sitemap-index.xml`. It lists the six pages above, not the redirect stubs.
 
@@ -73,14 +73,16 @@ The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.c
 
 ## Deploy to GitHub Pages
 
-The site is deployed to GitHub Pages by `.github/workflows/deploy.yml`. It builds and publishes on every push to `main`, and can also be run by hand from the Actions tab. The workflow builds only, so run the checks above before pushing.
+The site is deployed to GitHub Pages by `.github/workflows/deploy.yml`. On every push to `main` or `dev` and on every pull request it runs `npm ci`, `npm run check`, `npm run build` and `npm run check:routes`. Only a push to `main` goes on to publish `dist/`; it can also be run by hand from the Actions tab.
 
-First-time setup:
+Besides the page and redirect checks, `npm run check:routes` verifies the Pages output: every local link and image in `dist/` resolves to a file, the canonical and sitemap addresses are on `https://cozycarefreecastle.com`, `dist/CNAME` is `cozycarefreecastle.com`, `dist/.nojekyll` exists, and `robots.txt` names the sitemap.
 
-1. Create a GitHub repository and push this project.
-2. Under Settings → Pages, set the source to GitHub Actions.
-3. Under the same settings, set the custom domain to `cozycarefreecastle.com`. `public/CNAME` contains the same name.
-4. Point the apex at GitHub Pages (A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and, if you use IPv6, AAAA records `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`) and point `www` at `<owner>.github.io`.
+First-time setup, in this order:
+
+1. Create a GitHub repository, add it as `origin`, and push `main` and `dev`. Pages on a private repository needs a paid GitHub plan.
+2. Verify `cozycarefreecastle.com` in your GitHub account's Pages settings before pointing DNS at GitHub, so nobody else can claim the domain.
+3. Under the repository's Settings → Pages, set the source to GitHub Actions and the custom domain to `cozycarefreecastle.com`. `public/CNAME` contains the same name.
+4. Lower the DNS TTL a day ahead. Then point the apex at GitHub Pages (A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, and, if you use IPv6, AAAA records `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`) and point `www` at `<owner>.github.io`. Leave any MX and TXT records as they are, so mail keeps working.
 5. Once the certificate is issued, turn on Enforce HTTPS.
 6. After the new site is serving the domain, retire the Drupal host.
 
