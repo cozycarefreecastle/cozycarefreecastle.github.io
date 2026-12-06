@@ -17,6 +17,7 @@
 
 ### Changed
 
+- The FAQ and the Stay page say the minimum stay is 30 days with no maximum, replacing the one-season limit.
 - The Book block now states the 30-day minimum and, using the date in Colorado, suggests a stay for the current season. It no longer mentions a maximum stay.
 
 ### Fixed
