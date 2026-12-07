@@ -9,6 +9,7 @@ Static site for [cozycarefreecastle.com](https://cozycarefreecastle.com), built 
 - `/exterior` — yards, balcony, and parking
 - `/nearby` — nearby places by drive time
 - `/faq` — public questions
+- `/privacy` — what the site collects and which outside services it uses
 
 Every control labeled Book opens the same Zillow property page. That listing is the application page when the house is offered again. The site does not claim a current vacancy.
 
@@ -51,7 +52,7 @@ npm run check:routes   # checks the built output
 
 `npm run check:routes` fails on a missing page or redirect, a Book link that does not point to Zillow, a dollar amount, tenant-only wording such as a password, a door code, or a trash pickup day, a broken local link or image, a canonical or sitemap address off the domain, or a changed `CNAME`.
 
-The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.com/sitemap-index.xml`. It lists the six pages above, not the redirect stubs.
+The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.com/sitemap-index.xml`. It lists the pages above, not the redirect stubs.
 
 ## Analytics
 

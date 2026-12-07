@@ -4,7 +4,7 @@ import path from "node:path";
 const root = path.resolve(import.meta.dirname, "..");
 const dist = path.join(root, "dist");
 const zillow = "https://www.zillow.com/homes/126-Carefree-Pl-Pagosa-Springs,-CO-81147_rb";
-const pages = ["index.html", "interior/index.html", "exterior/index.html", "nearby/index.html", "faq/index.html", "404.html"];
+const pages = ["index.html", "interior/index.html", "exterior/index.html", "nearby/index.html", "faq/index.html", "privacy/index.html", "404.html"];
 const errors = [];
 
 async function text(rel) {
@@ -30,7 +30,7 @@ for (const entry of redirects) {
   }
 }
 
-const real = ["404.html", "index.html", "interior/index.html", "exterior/index.html", "nearby/index.html", "faq/index.html"];
+const real = ["404.html", "index.html", "interior/index.html", "exterior/index.html", "nearby/index.html", "faq/index.html", "privacy/index.html"];
 for (const rel of real) {
   const html = await text(rel);
   if (html.replace(/<script[\s\S]*?<\/script>/gi, "").includes("$")) errors.push(`dollar amount in ${rel}`);
@@ -59,6 +59,13 @@ for (const rel of real.filter((name) => name !== "404.html")) {
 for (const rel of stubRels) {
   if (/googletagmanager/i.test(await text(rel))) errors.push(`redirect stub ${rel} loads Google Analytics`);
 }
+
+for (const rel of real.filter((name) => name !== "404.html")) {
+  if (!/<footer\b[\s\S]*<a\b[^>]*href="\/privacy"/i.test(await text(rel))) errors.push(`${rel} footer has no link to /privacy`);
+}
+const privacy = await text("privacy/index.html");
+if (!privacy.includes("https://tools.google.com/dlpage/gaoptout")) errors.push("privacy page is missing the Google Analytics opt-out link");
+if (/REPLACE-ME/.test(privacy)) errors.push("privacy page still has a placeholder contact address");
 
 const weekday = /\b(?:mon|tues|wednes|thurs|fri|satur|sun)days?\b/i;
 const trash = /\btrash\b|\bpick(?:ed|s)?[- ]?up\b/i;

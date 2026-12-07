@@ -7,6 +7,7 @@ const consolidated = new Set([
   "/exterior/",
   "/nearby/",
   "/faq/",
+  "/privacy/",
 ]);
 
 export default defineConfig({

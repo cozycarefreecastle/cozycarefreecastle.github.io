@@ -4,6 +4,7 @@
 
 ### Added
 
+- A Privacy page at `/privacy` covering Google Analytics, Google Fonts, the newsletter and outside links, with a Privacy link in every page footer; `npm run check:routes` requires the footer link and the page contents.
 - Google Analytics 4 on the Interior, Exterior, Nearby, FAQ and home pages, in production builds only, with a one-line notice in the footer; `npm run check:routes` requires one script with a real measurement id on each page and none on the redirect pages.
 - The deploy workflow runs the type check, build and route checks on pushes to `main` and `dev` and on pull requests, and publishes only from `main`; `robots.txt` names the sitemap; `npm run check:routes` also verifies internal links and assets, the canonical and sitemap host, `CNAME` and `.nojekyll`.
 - A LittleTown.Pro ad below the Book block in the side column.
