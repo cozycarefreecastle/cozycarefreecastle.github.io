@@ -50,6 +50,16 @@ for (const rel of real) {
   if (/available now|vacant|for rent now/i.test(await text(rel))) errors.push(`${rel} claims a vacancy`);
 }
 
+const gtagUrl = /<script\b[^>]*src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=([^"]*)"/gi;
+for (const rel of real.filter((name) => name !== "404.html")) {
+  const ids = [...(await text(rel)).matchAll(gtagUrl)].map((match) => match[1]);
+  if (ids.length !== 1) errors.push(`${rel} loads the Google Analytics script ${ids.length} times, expected once`);
+  else if (!/^G-[A-Z0-9]{6,}$/.test(ids[0])) errors.push(`${rel} has Google Analytics id "${ids[0]}", which is not a real measurement id`);
+}
+for (const rel of stubRels) {
+  if (/googletagmanager/i.test(await text(rel))) errors.push(`redirect stub ${rel} loads Google Analytics`);
+}
+
 const weekday = /\b(?:mon|tues|wednes|thurs|fri|satur|sun)days?\b/i;
 const trash = /\btrash\b|\bpick(?:ed|s)?[- ]?up\b/i;
 const tenantOnly = [/password/i, /passcode/i, /\bSSID\b/i, /door\s+code/i, /keypad\s+code/i];

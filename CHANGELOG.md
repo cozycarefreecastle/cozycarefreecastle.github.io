@@ -4,6 +4,7 @@
 
 ### Added
 
+- Google Analytics 4 on the Interior, Exterior, Nearby, FAQ and home pages, in production builds only, with a one-line notice in the footer; `npm run check:routes` requires one script with a real measurement id on each page and none on the redirect pages.
 - The deploy workflow runs the type check, build and route checks on pushes to `main` and `dev` and on pull requests, and publishes only from `main`; `robots.txt` names the sitemap; `npm run check:routes` also verifies internal links and assets, the canonical and sitemap host, `CNAME` and `.nojekyll`.
 - A LittleTown.Pro ad below the Book block in the side column.
 - A Book summary at the top of the side column, and on narrow screens a sticky "Book Cozy Carefree Castle today!" banner in place of the header's Book button.

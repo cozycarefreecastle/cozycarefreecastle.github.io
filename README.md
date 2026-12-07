@@ -53,6 +53,10 @@ npm run check:routes   # checks the built output
 
 The sitemap is `dist/sitemap-index.xml`, served at `https://cozycarefreecastle.com/sitemap-index.xml`. It lists the six pages above, not the redirect stubs.
 
+## Analytics
+
+The pages load Google Analytics 4 with the measurement id `GA_MEASUREMENT_ID` in `src/lib/site.ts`. Only the production build includes it, so `npm run dev` sends nothing. The 404 page and the redirect pages do not load it. After a deploy, visit the live site and check that the visit appears under Reports → Realtime in Google Analytics.
+
 ## Editing content
 
 | What | Where |

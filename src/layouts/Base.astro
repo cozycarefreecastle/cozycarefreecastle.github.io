@@ -6,6 +6,7 @@ import NewsletterForm from "../components/NewsletterForm.astro";
 import BookBlock from "../components/BookBlock.astro";
 import LittleTownAd from "../components/LittleTownAd.astro";
 import BookBanner from "../components/BookBanner.astro";
+import { GA_MEASUREMENT_ID } from "../lib/site";
 interface Props {
   title: string;
   description: string;
@@ -26,6 +27,17 @@ const full = title.includes("Cozy Carefree Castle") ? title : `${title} | Cozy C
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Roboto+Condensed:wght@300;400&display=swap" rel="stylesheet" />
+    {import.meta.env.PROD && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}></script>
+        <script is:inline define:vars={{ id: GA_MEASUREMENT_ID }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag("js", new Date());
+          gtag("config", id);
+        </script>
+      </>
+    )}
   </head>
   <body>
     <SiteHeader />
